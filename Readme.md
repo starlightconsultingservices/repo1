@@ -1,11 +1,14 @@
-/code	
+/code	javascript
+```
 
-/details
+var first = 1;
+var second = 2;
+var sum = first + second;
 
-/saved-replies
+```
 
-/table	
 
-/tasklist	
+/table	2 3
+msg welcome
+title table
 
-/template	
